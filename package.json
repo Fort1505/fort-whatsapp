@@ -1,0 +1,8 @@
+{
+  "name": "fort-whatsapp",
+  "private": true,
+  "description": "WhatsApp Fort: recebe as conversas do WhatsApp Business, a IA escreve o rascunho da resposta e uma pessoa aprova antes de enviar.",
+  "engines": { "node": "22.x" },
+  "scripts": { "build": "node fonte/gerar.js", "test": "node teste/teste.js" },
+  "dependencies": { "@vercel/functions": "^3.0.0" }
+}
